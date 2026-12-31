@@ -6,7 +6,7 @@ Official standalone APK downloads and release notes for RR Explorer, an Android 
 
 [Open official releases](https://github.com/Jrcable1/RRExplorer-Releases/releases)
 
-The first stable release is currently being prepared. Once published, download the signed APK from its release assets. Previous versions remain available from the same releases page. Install updates through Settings → About RR Explorer → Check for updates or redownload the APK here. Android may ask you to allow APK installation from your download app.
+**[Download RR Explorer 1.5.0](https://github.com/Jrcable1/RRExplorer-Releases/releases/download/v1.5.0/RRExplorer-stable-73-1.5.0.apk)**. Download the signed APK from the release assets. Previous versions remain available from the same releases page. Check for future updates through Settings → About RR Explorer → Check for updates or redownload the APK here. Android may ask you to allow APK installation from your download app.
 
 The public edition supports local storage, root tools, dual-pane file management, OneDrive, Dropbox, MEGA, SFTP, SMB and FTP/FTPS. Google Drive is not included in the public edition. RR Explorer's existing Resurrected Remix compatibility requirement remains in place.
 
