@@ -1,2 +1,15 @@
-# RRExplorer-Releases
-Official RR Explorer APK downloads and release notes. Source code remains private.
+# RR Explorer
+
+Official standalone APK downloads and release notes for RR Explorer, an Android file manager developed by James Cable for Resurrected Remix.
+
+## Download
+
+[Open official releases](https://github.com/Jrcable1/RRExplorer-Releases/releases)
+
+The first stable release is currently being prepared. Once published, download the signed APK from its release assets. Previous versions remain available from the same releases page. Install updates through Settings → About RR Explorer → Check for updates or redownload the APK here. Android may ask you to allow APK installation from your download app.
+
+The public edition supports local storage, root tools, dual-pane file management, OneDrive, Dropbox, MEGA, SFTP, SMB and FTP/FTPS. Google Drive is not included in the public edition. RR Explorer's existing Resurrected Remix compatibility requirement remains in place.
+
+Developer: [James Cable](https://github.com/Jrcable1) · [Telegram](https://t.me/Jrcable2) · [Support via PayPal](https://paypal.me/Jrcable0)
+
+This repository is for APK downloads and release notes only. Application source code and personal builds are private.
